@@ -1,0 +1,28 @@
+2D CNN Spatial Split Results
+========================================
+Split: left 70% columns train, middle 15% validation, right 15% test
+Train columns: 0 to 236
+Validation columns: 237 to 288
+Test columns: 289 to 339
+Patch size: 11x11
+PCA components: 15
+Explained variance retained: 0.9993
+Best Validation Accuracy: 1.0000
+Spatial Test Accuracy: 0.9410
+Cohen Kappa Score: 0.8200
+
+                      precision    recall  f1-score   support
+
+             Asphalt     1.0000    0.9318    0.9647      1056
+             Meadows     0.0000    0.0000    0.0000         0
+              Gravel     0.0000    0.0000    0.0000         0
+               Trees     0.9770    0.9860    0.9815       215
+Painted metal sheets     0.0000    0.0000    0.0000         0
+           Bare Soil     0.0000    0.0000    0.0000         0
+             Bitumen     0.0000    0.0000    0.0000         0
+Self-Blocking Bricks     0.0000    0.0000    0.0000         0
+             Shadows     0.0000    0.0000    0.0000         0
+
+            accuracy                         0.9410      1271
+           macro avg     0.2197    0.2131    0.2162      1271
+        weighted avg     0.9961    0.9410    0.9675      1271

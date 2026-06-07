@@ -1,0 +1,30 @@
+2D CNN Buffered Block Spatial Split Results
+========================================
+Block size: 40x40
+Patch size: 11x11
+Buffer radius: 5 pixels
+Train samples: 24143
+Validation samples: 3653
+Test samples: 5811
+Ignored labeled pixels due to buffer: 9169
+PCA components: 15
+Explained variance retained: 0.9987
+Best Validation Accuracy: 0.9860
+Buffered Block Spatial Test Accuracy: 0.8708
+Cohen Kappa Score: 0.8410
+
+                      precision    recall  f1-score   support
+
+             Asphalt     1.0000    0.9967    0.9984       922
+             Meadows     0.6756    1.0000    0.8064       908
+              Gravel     0.9952    0.8528    0.9185       727
+               Trees     0.9082    0.9567    0.9318       393
+Painted metal sheets     0.1579    1.0000    0.2727        27
+           Bare Soil     1.0000    0.7073    0.8285      2118
+             Bitumen     1.0000    1.0000    1.0000        12
+Self-Blocking Bricks     0.8365    0.9936    0.9083       623
+             Shadows     0.9000    1.0000    0.9474        81
+
+            accuracy                         0.8708      5811
+           macro avg     0.8304    0.9452    0.8458      5811
+        weighted avg     0.9197    0.8708    0.8782      5811

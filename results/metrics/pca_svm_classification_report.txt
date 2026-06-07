@@ -1,0 +1,22 @@
+PCA + SVM Baseline Results
+========================================
+PCA components: 30
+Explained variance retained: 0.9997
+Overall Accuracy: 0.9462
+Cohen Kappa Score: 0.9285
+
+                      precision    recall  f1-score   support
+
+             Asphalt     0.9587    0.9452    0.9519      1989
+             Meadows     0.9631    0.9837    0.9733      5595
+              Gravel     0.8564    0.7952    0.8247       630
+               Trees     0.9820    0.9489    0.9651       919
+Painted metal sheets     1.0000    1.0000    1.0000       403
+           Bare Soil     0.9413    0.8933    0.9167      1509
+             Bitumen     0.8929    0.8772    0.8850       399
+Self-Blocking Bricks     0.8535    0.9068    0.8793      1105
+             Shadows     1.0000    0.9965    0.9982       284
+
+            accuracy                         0.9462     12833
+           macro avg     0.9387    0.9274    0.9327     12833
+        weighted avg     0.9463    0.9462    0.9460     12833

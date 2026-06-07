@@ -1,0 +1,20 @@
+1D CNN Results
+========================================
+Overall Accuracy: 0.9150
+Cohen Kappa Score: 0.8881
+
+                      precision    recall  f1-score   support
+
+             Asphalt     0.9298    0.9316    0.9307      1989
+             Meadows     0.9627    0.9328    0.9475      5595
+              Gravel     0.7541    0.7984    0.7756       630
+               Trees     0.7747    0.9880    0.8685       919
+Painted metal sheets     1.0000    0.9975    0.9988       403
+           Bare Soil     0.9091    0.8748    0.8916      1509
+             Bitumen     0.8366    0.8596    0.8480       399
+Self-Blocking Bricks     0.8820    0.8253    0.8527      1105
+             Shadows     1.0000    0.9930    0.9965       284
+
+            accuracy                         0.9150     12833
+           macro avg     0.8943    0.9112    0.9011     12833
+        weighted avg     0.9187    0.9150    0.9157     12833

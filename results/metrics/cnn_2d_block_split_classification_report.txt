@@ -1,0 +1,25 @@
+2D CNN Block Spatial Split Results
+========================================
+Block size: 20x20
+Patch size: 11x11
+PCA components: 15
+Explained variance retained: 0.9992
+Best Validation Accuracy: 0.9998
+Block Spatial Test Accuracy: 0.9962
+Cohen Kappa Score: 0.9950
+
+                      precision    recall  f1-score   support
+
+             Asphalt     0.9985    1.0000    0.9992      1294
+             Meadows     0.9997    1.0000    0.9998      2949
+              Gravel     0.9607    1.0000    0.9799       293
+               Trees     0.9806    0.9982    0.9893       557
+Painted metal sheets     1.0000    1.0000    1.0000       110
+           Bare Soil     1.0000    1.0000    1.0000       982
+             Bitumen     1.0000    1.0000    1.0000       247
+Self-Blocking Bricks     1.0000    0.9586    0.9788       362
+             Shadows     1.0000    0.8969    0.9457        97
+
+            accuracy                         0.9962      6891
+           macro avg     0.9933    0.9837    0.9881      6891
+        weighted avg     0.9963    0.9962    0.9962      6891
